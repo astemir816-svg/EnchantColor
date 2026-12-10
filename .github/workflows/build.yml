@@ -56,3 +56,5 @@ jobs:
           path: ${{ runner.temp }}/enchantcolor-src/EnchantColor/build/**/EnchantColor.levipack
           if-no-files-found: error
           retention-days: 14
+
+# Rebuild after correcting the source archive layout.
